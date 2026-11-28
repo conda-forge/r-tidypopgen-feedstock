@@ -44,7 +44,7 @@ requirements:
     - r-base
     - r-mass
     - r-rcpp
-    - r-rcpparmadillo >=0.9.600
+    - r-rcppeigen
     - r-bigparallelr
     - r-bigsnpr
     - r-bigstatsr
@@ -52,10 +52,12 @@ requirements:
     - r-foreach
     - r-generics
     - r-ggplot2
+    - r-lifecycle >=1.0.2
     - r-patchwork
     - r-rlang
     - r-rmio
     - r-runner
+    - r-rspectra
     - r-sf
     - r-tibble
     - r-tidyr
@@ -67,7 +69,7 @@ requirements:
     - r-base
     - r-mass
     - r-rcpp
-    - r-rcpparmadillo >=0.9.600
+    - r-rcppeigen
     - r-bigparallelr
     - r-bigsnpr
     - r-bigstatsr
@@ -75,10 +77,12 @@ requirements:
     - r-foreach
     - r-generics
     - r-ggplot2
+    - r-lifecycle >=1.0.2
     - r-patchwork
     - r-rlang
     - r-rmio
     - r-runner
+    - r-rspectra
     - r-sf
     - r-tibble
     - r-tidyr
