@@ -3,7 +3,7 @@
 
 package:
   name: r-tidypopgen
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cd3f38353eda249851e5b281226820d45fab420cb32c0437a87ebf52793c873e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
